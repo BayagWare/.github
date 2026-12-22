@@ -1,261 +1,115 @@
-
 <div align="center">
 
 # BayagWare
 
+### Independent Student-Led Software Development Organization
+
 **Unconventional Name. Unreasonably Serious Engineering.**
 
-An independent software development organization solving
-real problems and occasionally creating new ones.
+Building practical software, questioning unnecessary complexity,
+and occasionally investigating our own decisions.
 
 ![Engineering](https://img.shields.io/badge/Engineering-Serious-238636?style=flat-square)
-![Management](https://img.shields.io/badge/Management-Questionable-orange?style=flat-square)
-![Complexity](https://img.shields.io/badge/Complexity-Unnecessary%20Until%20Proven%20Otherwise-0969DA?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-KISS-0969DA?style=flat-square)
+![Management](https://img.shields.io/badge/Management-Unsupervised-orange?style=flat-square)
+![Budget](https://img.shields.io/badge/Budget-Student%20Allowance-red?style=flat-square)
 ![Naming](https://img.shields.io/badge/Naming-Under%20Investigation-red?style=flat-square)
+![Organization](https://img.shields.io/badge/Organization-Student--Led-blue?style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=BayagWare&label=Profile%20Views&color=0e75b6&style=flat-square)
 
 *Because great software takes guts.*
 
+[Repositories](https://github.com/orgs/BayagWare/repositories) · [Organization](https://github.com/BayagWare)
+
 </div>
 
 ---
 
-## About Us
+> BayagWare is a student-led initiative. Corporate terminology and metrics are satire, not verified commercial claims.
 
-BayagWare is an independent software development organization
-dedicated to building efficient, reliable, and maintainable
-software.
+## Executive Summary
 
-We believe that software engineering should be taken
-seriously, even when the organization behind it cannot
-reasonably be expected to explain its name.
+BayagWare is an independent, student-led software development organization focused on practical engineering, technical experimentation, collaborative learning, and responsible software development.
 
-Our approach combines technical curiosity, practical
-engineering, continuous learning, and a healthy distrust
-of anything described as production-ready without evidence.
+Our primary objective is to solve identifiable problems through reliable, efficient, and maintainable software.
 
-## Mission
+Our secondary objective is to avoid becoming the problem we originally intended to solve.
 
-To develop useful software, contribute to the developer
-community, and solve problems without introducing three
-additional problems for every problem resolved.
+We maintain a healthy distrust of unnecessary complexity, unverified performance claims, and architectural decisions made exclusively for presentation purposes.
 
-## Vision
+While our organizational name may raise legitimate questions, our engineering standards are intended to answer them.
 
-To establish a sustainable software ecosystem where
-innovation, simplicity, and reliability coexist.
+Our corporate ambitions occasionally exceed our academic qualifications, available infrastructure, and financial resources.
 
-Preferably without requiring a meeting to discuss
-the possibility of scheduling another meeting.
+Development continues regardless.
+
+## Mission and Vision
+
+### Mission
+
+To develop useful, accessible, and maintainable software, contribute to the developer community, and encourage continuous learning through practical engineering.
+
+We aim to resolve problems without introducing three additional problems for every successful resolution.
+
+### Vision
+
+To establish a sustainable software development ecosystem where creativity, reliability, and technical knowledge coexist without unnecessary barriers.
+
+Preferably without establishing a committee to investigate whether such an ecosystem requires another committee.
+
+### Core Values
+
+- Curiosity over complacency.
+- Evidence over assumptions.
+- Simplicity over unnecessary abstraction.
+- Collaboration over ego.
+- Reliability over premature announcements.
+- Learning over artificial productivity.
+- Accountability over creative explanations.
+- Practical experience over unnecessary credentials.
 
 ## Areas of Development
 
-| Domain | Focus |
+| Domain | Operational Objective |
 | :--- | :--- |
-| Software Development | Applications that serve an actual purpose. |
-| Game Development | Games designed to entertain, not frustrate. |
+| Application Development | Building applications that serve an actual purpose. |
+| Game Development | Providing entertainment without unnecessary suffering. |
 | Game Engines | Reinventing the wheel for educational purposes. |
-| Graphics | Making mathematics visually acceptable. |
-| Infrastructure | Keeping systems operational against all odds. |
-| Developer Tools | Automating tasks we were too lazy to repeat. |
-| Algorithms | Finding unnecessarily clever solutions to simple problems. |
-| Research | Discovering why our original assumptions were wrong. |
-
-## Engineering Principles
-
-| Principle | Interpretation |
-| :--- | :--- |
-| KISS | Complexity is not a professional achievement. |
-| DRY | Copying code is not a sustainable architecture. |
-| YAGNI | Your imaginary future users can wait. |
-| SoC | Give every component a responsibility, including management. |
-| SOLID | Architecture should survive its original developer. |
-| Reliability | It works on my machine is not a certification. |
-| Performance | Benchmarks before bragging rights. |
-| Transparency | Document failures before calling them features. |
-| Maintainability | Your future self is also a developer. |
-
-## Development Philosophy
-
-We prioritize:
-
-- Functionality over impressive architecture diagrams.
-- Quality over artificially inflated commit counts.
-- Evidence over confidence.
-- Documentation over archaeological investigation.
-- Collaboration over unnecessary technical arguments.
-- Practical engineering over resume-driven development.
-- Working software over ambitious announcements.
-
-A solution is not automatically better because it uses
-more dependencies, more abstractions, or a programming
-language that requires a separate explanation of its syntax.
-
-## Corporate Policies
-
-### Dependency Management
-
-Dependencies must justify their existence.
-
-Installing an entire framework to perform a basic
-calculation is discouraged, regardless of how impressive
-the resulting technology stack looks.
-
-### Performance Optimization
-
-Optimization must be supported by measurable evidence.
-
-Reducing execution time from 0.002 milliseconds to
-0.001 milliseconds does not automatically justify
-rewriting the entire application.
-
-### Feature Development
-
-Every feature must solve an identifiable problem.
-
-Creating features solely to increase version numbers
-is considered administrative entertainment.
-
-### Testing
-
-All meaningful changes should undergo appropriate testing.
-
-Confidence, optimism, and successfully compiling the
-source code are not substitutes for regression tests.
-
-### Technical Debt
-
-Technical debt is acknowledged, documented, and addressed
-when appropriate.
-
-Renaming technical debt to legacy architecture does not
-constitute repayment.
-
-### Project Completion
-
-Projects are allowed to be finished.
-
-Not every repository requires a framework, plugin system,
-distributed architecture, artificial intelligence,
-or a complete rewrite every other Tuesday.
-
-## Quality Assurance
-
-Our definition of production-ready includes:
-
-- Verified functionality.
-- Appropriate regression testing.
-- Consistent source code formatting.
-- Documented limitations.
-- Reasonable resource consumption.
-- Maintainable architecture.
-- A legitimate reason for the software to exist.
-
-A successful build is considered the beginning of
-verification, not the conclusion.
-
-## Organizational Structure
-
-BayagWare operates under a flexible organizational model.
-
-Responsibilities may include:
-
-- Software Engineering
-- Research and Development
-- Quality Assurance
-- Infrastructure Management
-- Technical Documentation
-- Executive Decision-Making
-- Investigating Executive Decision-Making
-
-Multiple responsibilities may be assigned to the same
-individual due to resource availability, operational
-requirements, or the complete absence of other volunteers.
-
-## Open Source
-
-We support open-source development, knowledge sharing,
-proper attribution, and responsible software distribution.
-
-Each repository maintains its own licensing terms.
-
-Publicly accessible source code should not be confused
-with unrestricted permission to redistribute it.
-
-We read licenses.
-
-Occasionally, we even understand them.
-
-## Contributions
-
-Contributions are welcome from developers of all
-experience levels.
-
-We appreciate:
-
-- Bug fixes and improvements.
-- Meaningful feature proposals.
-- Documentation and testing.
-- Constructive technical criticism.
-- Performance benchmarks.
-- Reports of questionable architectural decisions.
-
-Contributors are encouraged to explain what their changes
-solve rather than how many files they managed to modify.
-
-## Frequently Asked Questions
-
-**Is BayagWare a serious organization?**
-
-Technically, yes.
-
-**Who approved the organization name?**
-
-The approval process remains undocumented.
-
-**Why not use a more professional name?**
-
-Professionalism is evaluated through engineering quality,
-not the availability of an acceptable GitHub username.
-
-**Do you guarantee bug-free software?**
-
-No. We prefer achievable commitments.
-
-**Why build something that already exists?**
-
-Learning, experimentation, independence, and occasionally
-a reasonable technical justification.
-
-**When will the next project be released?**
-
-When it is ready, not when the version number looks nice.
-
-**Does BayagWare follow industry standards?**
-
-Where applicable, beneficial, and reasonably understood.
-
-**Is this README unnecessarily long?**
-
-An internal investigation is currently underway.
-
-## Disclaimer
-
-BayagWare is a software development organization.
-
-Our engineering decisions are subject to technical review.
-
-Our naming decisions are apparently not.
-
----
-
-<div align="center">
-
-**Built with Curiosity. Engineered with Purpose.**
-
-*Managed with questionable judgment.*
-
-*Named without supervision.*
-
-Copyright &copy; 2026 BayagWare
-
-</div>
+| Graphics and Rendering | Making mathematics visually acceptable. |
+| Infrastructure | Preventing systems from becoming incidents. |
+| Developer Tools | Automating tasks we were unwilling to repeat. |
+| Algorithms | Solving problems with measurable efficiency. |
+| Research | Discovering why our assumptions were incorrect. |
+| Open Source | Sharing knowledge without sharing unnecessary problems. |
+| Experimental Technology | Determining whether questionable ideas are technically viable. |
+
+## Core Authors & Maintainers
+
+BayagWare is founded and maintained by students who share an interest in software development, technical experimentation, and questionable organizational branding.
+
+| Name | Role | GitHub |
+| :--- | :--- | :--- |
+| Rentsu | Founder & Maintainer | [@Rentsu](https://github.com/Rentsu) |
+| ajgiou | Founder & Maintainer | [@ajgiou](https://github.com/ajgiou) |
+| gvybzy | Founder & Maintainer | [@gvybzy](https://github.com/gvybzy) |
+| ervs11 | Founder & Maintainer | [@ervs11](https://github.com/ervs11) |
+
+All founders share responsibility for the organization's development, technical direction, and collective decisions. The founder designation does not establish a corporate hierarchy, employment relationship, or financial entitlement.
+
+Academic responsibilities take precedence over corporate ambitions, particularly during examination periods.
+
+Management remains subject to academic deadlines.
+
+## Documentation
+
+- [Full documentation index](https://github.com/BayagWare/.github/blob/main/README.md)
+- [Constitution](https://github.com/BayagWare/.github/blob/main/governance/CONSTITUTION.md)
+- [Engineering standards](https://github.com/BayagWare/.github/blob/main/engineering/STANDARDS.md)
+- [Corporate metrics and annual report](https://github.com/BayagWare/.github/blob/main/corporate/ANNUAL_REPORT.md)
+- [Financial disclosure](https://github.com/BayagWare/.github/blob/main/corporate/FINANCIAL_REPORT.md)
+- [Academic affairs](https://github.com/BayagWare/.github/blob/main/corporate/ACADEMIC_AFFAIRS.md)
+- [Contributing](https://github.com/BayagWare/.github/blob/main/CONTRIBUTING.md)
+- [Security](https://github.com/BayagWare/.github/blob/main/SECURITY.md)
+- [Legal disclaimer](https://github.com/BayagWare/.github/blob/main/DISCLAIMER.md)
+
+*Corporate ambitions. Student allowances.*
